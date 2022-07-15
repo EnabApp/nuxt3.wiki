@@ -27,13 +27,13 @@ Slot elements will be set to the left of the input. In `Usage` used a button for
 # 2. Dropdown
 
 **Attributes**
-1. label: Text up to the input
-2. v-model: A variable so changed value will be set to. If we pass array of objects (id, value) then id will be returned.
-3. icon: an Iconify icon.
-4. placeholder: A hint-text before typing a value.
-5. type: Default input types.
-6. list: Array of objects which has two keys (id, value).
-7. multiple: If we add multiple attribute then user can select multiple items and the data that returned to the model will be as string of array (which need to be parsed to convert it to array data type).
+1. `label` Text up to the input
+2. `v-model` A variable so changed value will be set to. If we pass array of objects (id, value) then id will be returned.
+3. `icon` an Iconify icon.
+4. `placeholder` A hint-text before typing a value.
+5. `type` Default input types.
+6. `list` Array of objects which has two keys (id, value).
+7. `multiple` If we add multiple attribute then user can select multiple items and the data that returned to the model will be as string of array (which need to be parsed to convert it to array data type).
 
 **Slot**
 
@@ -54,10 +54,10 @@ Slot elements will be set to the left of the input. In `Usage` used a button for
 # 3. Modal
 
 **Attributes**
-1. v-model: A variable to reference state of modal.
-2. confirm: When confirm attribute assigned a text then confirm button will show inside modal labeled by the text. 
-3. @confirm: An event listener when confirm button gets clicked it will invoke `modalConfirmed` function.
-3. @cancel: An event listener when cancel button gets clicked it will invoke `modalCanceled` function.
+1. `v-model` A variable to reference state of modal.
+2. `confirm` When confirm attribute assigned a text then confirm button will show inside modal labeled by the text. 
+3. `@confirm` An event listener when confirm button gets clicked it will invoke `modalConfirmed` function.
+3. `@cancel` An event listener when cancel button gets clicked it will invoke `modalCanceled` function.
 
 **Slot**
 

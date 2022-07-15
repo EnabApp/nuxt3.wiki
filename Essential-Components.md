@@ -17,6 +17,8 @@ Slot elements will be set to the left of the input. In `Usage` used a button for
 </UiInput>
 ```
 
+***
+
 # 2. Dropdown
 
 **Attributes**

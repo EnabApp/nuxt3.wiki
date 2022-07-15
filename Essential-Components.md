@@ -1,4 +1,4 @@
-# Input
+# 1. Input
 **Attributes**
 1. label: Text up to the input
 2. v-model: A variable so changed value will be set to.
@@ -17,7 +17,7 @@ Slot elements will be set to the left of the input. In `Usage` used a button for
 </UiInput>
 ```
 
-# Dropdown
+# 2. Dropdown
 
 **Attributes**
 1. label: Text up to the input

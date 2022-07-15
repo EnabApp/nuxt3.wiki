@@ -1,12 +1,17 @@
 # 1. Input
 **Attributes**
-1. label: Text up to the input
-2. v-model: A variable so changed value will be set to.
-3. icon: an Iconify icon.
-4. placeholder: A hint-text before typing a value.
-5. type: Default input types.
+1. ``label``: Text up to the input
+2. `v-model`: A variable so changed value will be set to.
+3. `icon`: an Iconify icon.
+4. `placeholder`: A hint-text before typing a value.
+5. `type`: Default input types. Cases for types:
+  - `password`: Additional action button will be added to show/hide button.
+  - `number`: Additional actions buttons (˄, ˅) will be added and it will increase/decrease input value by 1. You can change incremental value by passing 
+    `increment` attribute to the input (accepting float/int).
+
 
 **Slot**
+
 Slot elements will be set to the left of the input. In `Usage` used a button for an action.
 
 **Usage**
@@ -31,6 +36,7 @@ Slot elements will be set to the left of the input. In `Usage` used a button for
 7. multiple: If we add multiple attribute then user can select multiple items and the data that returned to the model will be as string of array (which need to be parsed to convert it to array data type).
 
 **Slot**
+
 Slot elements will be set to the left of the input. In `Usage` used a button for an action.
 
 **Usage**
@@ -54,6 +60,7 @@ Slot elements will be set to the left of the input. In `Usage` used a button for
 3. @cancel: An event listener when cancel button gets clicked it will invoke `modalCanceled` function.
 
 **Slot**
+
 1. `v-slot:title`: Modal title.
 2. Default: Content of modal which will appear when modal gets clicked.
 

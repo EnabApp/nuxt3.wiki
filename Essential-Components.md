@@ -6,8 +6,7 @@
 4. `placeholder` A hint-text before typing a value.
 5. `type` Default input types. Cases for types:
     - `password` Additional action button will be added to show/hide button.
-    - `number` Additional actions buttons (˄, ˅) will be added and it will increase/decrease input value by 1. You can change incremental value by passing 
-    - `increment` attribute to the input (accepting float/int).
+    - `number` Additional actions buttons (˄, ˅) will be added and it will increase/decrease input value by 1. You can change incremental value by passing `increment` attribute to the input (accepting float/int).
 
 
 **Slot**

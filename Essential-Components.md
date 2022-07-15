@@ -61,8 +61,8 @@ Slot elements will be set to the left of the input. In `Usage` used a button for
 
 **Slot**
 
-1. `v-slot:title`: Modal title.
-2. Default: Content of modal which will appear when modal gets clicked.
+1. `v-slot:title` Modal title.
+2. `Default` Content of modal which will appear when modal gets clicked.
 
 **Usage**
 ```HTML

@@ -42,3 +42,40 @@ Slot elements will be set to the left of the input. In `Usage` used a button for
   <button>Save</button>
 </UiDropdown>
 ```
+
+***
+
+# 3. Modal
+
+**Attributes**
+1. v-model: A variable to reference state of modal.
+2. confirm: When confirm attribute assigned a text then confirm button will show inside modal labeled by the text. 
+3. @confirm: An event listener when confirm button gets clicked it will invoke `modalConfirmed` function.
+3. @cancel: An event listener when cancel button gets clicked it will invoke `modalCanceled` function.
+
+**Slot**
+1. `v-slot:title`: Modal title.
+2. Default: Content of modal which will appear when modal gets clicked.
+
+**Usage**
+```HTML
+<Teleport to="body">
+  <UiModal v-model="stateModal" confirm="Save" @confirm="modalConfirmed" @cancel="modalCanceled">
+    <template v-slot:title>Modal Title</template>
+    Content
+  </UiModal>
+</Teleport>
+```
+```JavaScript
+const [stateModal, toggleModal] = useToggle(false);
+
+const modalConfirmed = () => {
+  console.log("Confirmed");
+  stateModal.value = false;
+};
+
+const modalCanceled = () => {
+  console.log("Canceled");
+  stateModal.value = false;
+};
+```

@@ -1,9 +1,9 @@
-Welcome to Nuxt Wikiiiiiiiiiiiiiiiiiiiiiii2233
+Welcome to Nuxt Wiki2
 
 ### Update Wiki
 ```bash
 cd wiki
 git add .
 git commit -m "update wiki"
-git push
+git push origin master
 ```

@@ -85,3 +85,24 @@ const modalCanceled = () => {
   stateModal.value = false;
 };
 ```
+
+***
+
+# 4. Switcher
+
+**Attributes**
+1. `v-model` A variable so changed value will be set to. Returns id
+6. `list` Array of objects which has two keys (id, value, icon (optional)).
+
+**Slot**
+No Slot
+
+**Usage**
+```HTML
+<UiSwitch v-model="switcher" :list="[
+  {id: '1', value: 'Dog', icon: 'i-clarity-email-solid'},
+  {id: '2', value: 'Cat', icon: 'i-clarity-email-solid'},
+  {id: '3', value: 'Lizard', icon: 'i-clarity-email-solid'},
+  {id: '4', value: 'Shark', icon: 'i-clarity-email-solid'},
+]" />
+```

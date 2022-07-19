@@ -108,7 +108,7 @@ No Slot
 ```
 ***
 
-# 4. Button
+# 5. Button
 
 **Attributes**
 1. `title` A String variable so set button title .

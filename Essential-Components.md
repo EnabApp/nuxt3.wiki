@@ -112,12 +112,13 @@ No Slot
 # 5. Button
 
 **Attributes**
-1. `title` A String variable so set button title , usage `<UiButton title="Your Title" />` .
+1. `title` A String variable so set button title , the default title will be "Button" , usage `<UiButton title="Your Title" />` .
 2. `color` A String variable to change button color and default will be primary ,  you have ( warning , success , error , light , dark , slate and the default is primary ) , usage `<UiButton color="success" />`.
 3. `outline` A Boolean variable to make outline button if you want , and the default type will be `solid` , usage `<UiButton :outline=true />` . 
 4. `to` A String variable to make Nuxt Link button , you can sent a path as a string , usage `<UiButton to="/your/path" /> ` .
-5. `disabled` A Boolean variable to disabled (button) , make sure this attribute not work with `to` attribute together , usage `:disabled=true` .
-6. `activeClass` A String variable to set the active class , usage `<UiButton activeClass="your class" />`
+5. `disabled` A Boolean variable to disabled (button) , make sure this attribute not work with `to` attribute together , usage `<UiButton :disabled=true />` .
+6. `activeClass` A String variable to set the active class , usage `<UiButton activeClass="your class" />` .
+7. `loading` A Boolean variable to set loading icon if data will be loading , usage `<UiButton :loading=true />`
 
 **Slot**
 

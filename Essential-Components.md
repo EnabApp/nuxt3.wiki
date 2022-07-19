@@ -124,4 +124,5 @@ No Slot
 **Usage**
 ```HTML
 <UiButton title="Your Title" to="/another/page" color="warning" outline=true w="96" />
+<UiButton title="Another Title" color="error" :solid=true :disabled=true w="96" />
 ```

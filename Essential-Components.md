@@ -113,10 +113,9 @@ No Slot
 **Attributes**
 1. `title` A String variable so set button title .
 2. `color` A String variable to change button color and default will be primary ,  you have ( warning , success , error , slate , secondary and the default is primary ) .
-3. `solid` A Boolean variable to make solid button if you want , usage `:solid=true` .
-4. `outline` A Boolean variable to make outline button if you want , you can only take one type of button ( solid or outline) , usage `:outline=true` . 
-5. `to` A String variable to make Nuxt Link button , you can sent a path as a string .
-6. `disabled` A Boolean variable to disabled (button) , make sure this attribute not work with `to` attribute together , usage `:disabled=true` .
+3. `outline` A Boolean variable to make outline button if you want , and the default type will be `solid` , usage `:outline=true` . 
+4. `to` A String variable to make Nuxt Link button , you can sent a path as a string .
+5. `disabled` A Boolean variable to disabled (button) , make sure this attribute not work with `to` attribute together , usage `:disabled=true` .
 
 **Slot**
 No Slot

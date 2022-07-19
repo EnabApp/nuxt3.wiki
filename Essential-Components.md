@@ -95,6 +95,7 @@ const modalCanceled = () => {
 2. `list` Array of objects which has two keys (id, value, icon (optional)).
 
 **Slot**
+
 No Slot
 
 **Usage**
@@ -118,10 +119,26 @@ No Slot
 5. `disabled` A Boolean variable to disabled (button) , make sure this attribute not work with `to` attribute together , usage `:disabled=true` .
 
 **Slot**
+
 No Slot
 
 **Usage**
 ```HTML
 <UiButton title="Your Title" to="/another/page" color="warning" :outline=true w="96" />
 <UiButton title="Another Title" color="error" :solid=true :disabled=true w="96" />
+```
+***
+
+# 6. Close Button
+
+**Attributes**
+1. `color` A String variable to change button color and default will be null(gives icon color black) , it receives primary color and gives "white color".
+
+**Slot**
+
+No Slot
+
+**Usage**
+```HTML
+  <UiCloseButton color="primary" />
 ```

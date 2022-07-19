@@ -92,7 +92,7 @@ const modalCanceled = () => {
 
 **Attributes**
 1. `v-model` A variable so changed value will be set to. Returns id
-6. `list` Array of objects which has two keys (id, value, icon (optional)).
+2. `list` Array of objects which has two keys (id, value, icon (optional)).
 
 **Slot**
 No Slot
@@ -105,4 +105,22 @@ No Slot
   {id: '3', value: 'Lizard', icon: 'i-clarity-email-solid'},
   {id: '4', value: 'Shark', icon: 'i-clarity-email-solid'},
 ]" />
+```
+***
+
+# 4. Button
+
+**Attributes**
+1. `title` A String variable so set button title .
+2. `color` A String variable to change button color and default will be primary ,  you have ( warning , success , error , secondary ) .
+3. `solid` A Boolean variable to make solid button if you want .
+4. `outline` A Boolean variable to make outline button if you want . 
+5. `to` A String variable to make Nuxt Link button , you can sent a path as a string .
+
+**Slot**
+No Slot
+
+**Usage**
+```HTML
+<UiButton title="Your Title" to="/another/page" color="warning" outline=true />
 ```

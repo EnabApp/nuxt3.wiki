@@ -114,8 +114,9 @@ No Slot
 1. `title` A String variable so set button title .
 2. `color` A String variable to change button color and default will be primary ,  you have ( warning , success , error , secondary ) .
 3. `solid` A Boolean variable to make solid button if you want .
-4. `outline` A Boolean variable to make outline button if you want . 
+4. `outline` A Boolean variable to make outline button if you want , you can only take one type of button ( solid or outline) . 
 5. `to` A String variable to make Nuxt Link button , you can sent a path as a string .
+6. `disabled` A Boolean variable to disabled (button) , make sure this attribute not work with `to` attribute together .
 
 **Slot**
 No Slot

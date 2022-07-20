@@ -119,7 +119,7 @@ No Slot
 5. `disabled` A Boolean variable to disabled (button) , make sure this attribute not work with `to` attribute together , usage `<UiButton :disabled=true />` .
 6. `activeClass` A String variable to set the active class , usage `<UiButton activeClass="your class" />` .
 7. `loading` A Boolean variable to set loading icon if data will be loading , usage `<UiButton :loading=true />` .
-8. `icon` A String variable , you can make button with title and icon by sent `icon` attribute with `title` attribute , and you can make icon button by sent `icon` attribute without `title` , usage `<UiButton icon="i-icon-icon" />`.
+8. `icon` A String variable , you can make button with Text and icon by sent `icon` attribute with `title` attribute , and you can make icon button by sent `icon` attribute without `title` , usage `<UiButton icon="i-icon-icon" />`.
 **Slot**
 
 No Slot
@@ -127,12 +127,12 @@ No Slot
 **Usage**
 ```HTML
 <!-- Nuxt-Link Button -->
-<UiButton title="Your Title" to="/another/page" w="96" />
+<UiButton title="Main Page" to="/another/page" w="96" />
 
-<!-- Title Button -->
+<!-- Text Button -->
 <UiButton title="Delete" color="error" :outline=true :loading=true w="96" />
 
-<!-- Title Icon Button -->
+<!-- Text Icon Button -->
 <UiButton title="Edit" icon="i-icon-icon" color="warning" :outline=true :loading=true w="96" />
 
 <!-- Icon Button -->

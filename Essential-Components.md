@@ -126,9 +126,14 @@ No Slot
 
 **Usage**
 ```HTML
-<!-- Button With Title -->
-<UiButton title="Your Title" to="/another/page" color="warning" :outline=true w="96" />
-<UiButton title="Another Title" color="error" :solid=true :loading=true w="96" />
+<!-- Nuxt-Link Button -->
+<UiButton title="Your Title" to="/another/page" w="96" />
+
+<!-- Title Button -->
+<UiButton title="Delete" color="error" :outline=true :loading=true w="96" />
+
+<!-- Title Icon Button -->
+<UiButton title="Edit" icon="i-icon-icon" color="warning" :outline=true :loading=true w="96" />
 
 <!-- Icon Button -->
 <UiButton icon="i-icon-icon" color="success" :outline=true w=24 />

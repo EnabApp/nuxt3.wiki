@@ -138,6 +138,7 @@ No Slot
 <!-- Icon Button -->
 <UiButton icon="i-icon-icon" color="success" :outline=true w=24 />
 ```
+
 ***
 
 # 6. Close Button
@@ -152,4 +153,32 @@ No Slot
 **Usage**
 ```HTML
   <UiCloseButton color="primary" />
+```
+
+***
+
+# 7. Tabs (TabGroup)
+
+**Attributes**
+1. `tabs` Array variable which contains labels of tabs. E.g. ['Home', 'About', ...]
+2. `selected` Number of selected tab. E.g. (:selected="2")
+3. `col` Boolean if tabs shows as columns (true) or rows (false/default).
+
+**Slot**
+
+Complex Slot shows as below
+
+**Usage**
+```HTML
+  <UiTabGroup :col="false" :selected="1" :tabs="['Home', 'About', 'Contact']">
+      <template #tab-1>
+        <h1>Home</h1>
+      </template>
+      <template #tab-2>
+        <h1>About</h1>
+      </template>
+      <template #tab-3>
+        <h1>Contact</h1>
+      </template>
+  </UiTabGroup>
 ```

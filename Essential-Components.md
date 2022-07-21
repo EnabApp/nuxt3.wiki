@@ -182,3 +182,35 @@ Complex Slot shows as below
       </template>
   </UiTabGroup>
 ```
+
+
+***
+
+# 8. Menu (Dropdown)
+
+**Attributes (MenuItem) **
+1. `multiple` Boolean. If MenuItem has nested items.
+2. `title` String. If MenuItem has nested items with toggle button.
+
+**Slot**
+
+Complex Slot shows as below
+
+**Usage**
+```HTML
+<UiMenu>
+  <UiMenuItem multiple title="Option 1">
+    <UiMenuItem icon="i-clarity-email-solid"> Option 1.1 </UiMenuItem>
+    <UiMenuItem icon="i-clarity-email-solid"> Option 1.2 </UiMenuItem>
+
+    <UiMenuItem multiple title="Option 1.3">
+      <UiMenuItem icon="i-clarity-email-solid"> Option 1.3.1 </UiMenuItem>
+      <UiMenuItem icon="i-clarity-email-solid"> Option 1.3.2 </UiMenuItem>
+      <UiMenuItem icon="i-clarity-email-solid"> Option 1.3.3 </UiMenuItem>
+    </UiMenuItem>
+  </UiMenuItem>
+  
+  <UiMenuItem icon="i-clarity-email-solid"> Option 2 </UiMenuItem>
+  <UiMenuItem icon="i-clarity-email-solid"> Option 3 </UiMenuItem>
+</UiMenu>
+```

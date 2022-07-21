@@ -188,7 +188,7 @@ Complex Slot shows as below
 
 # 8. Menu (Dropdown)
 
-**Attributes (MenuItem) **
+** Attributes (MenuItem) **
 1. `multiple` Boolean. If MenuItem has nested items.
 2. `title` String. If MenuItem has nested items with toggle button.
 
